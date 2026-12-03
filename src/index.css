@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+
+:root {
+  /* =========================================================
+     SaaS UI Theme (Independent Fixed Application Theme)
+     Clean white + soft peach surfaces, subtle borders, 
+     dark burgundy/rose accents, professional minimal editorial feel
+     ========================================================= */
+  --saas-bg: #FAF7F5;                  /* General app background (soft light peach tint) */
+  --saas-surface: #FFFFFF;             /* Clean white card / panel / header background */
+  --saas-surface-subtle: #FFF8F5;      /* Subtle soft peach surface for active items, section headers */
+  --saas-surface-hover: #F7EFE9;       /* Hover background for buttons/items */
+  --saas-border: #E8DFD7;              /* Subtle border color */
+  --saas-border-strong: #D9CCC0;       /* Darker border for active/focused inputs */
+  
+  --saas-text-primary: #2B2123;        /* Dark slate/charcoal text */
+  --saas-text-secondary: #706265;      /* Muted text */
+  --saas-text-tertiary: #9E8E91;       /* Light caption text */
+
+  --saas-accent: #4D0710;              /* Dark burgundy/rose main accent */
+  --saas-accent-hover: #3A040B;        /* Darker burgundy on hover */
+  --saas-accent-light: #FFF0EB;        /* Light peach badge / active tab background */
+  --saas-accent-border: #E8D2C9;       /* Peach tint border */
+  --saas-accent-text: #4D0710;         /* Burgundy text for active state / badges */
+
+  --saas-stage-bg: #EFE7E1;            /* Background for preview canvas stage area */
+  --saas-grid-line: #E5DBD2;           /* Grid line for studio preview canvas */
+
+  --saas-radius: 12px;
+  --saas-radius-lg: 16px;
+  --saas-radius-sm: 8px;
+  --saas-shadow-sm: 0 1px 3px rgba(77, 7, 16, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --saas-shadow: 0 4px 16px rgba(77, 7, 16, 0.06);
+  --saas-shadow-lg: 0 12px 32px rgba(77, 7, 16, 0.1);
+
+  /* Carousel Slide Default Tokens */
+  --primary: #4D0710;
+  --secondary: #241A17;
+  --accent: #4D0710;
+  --dark: #241A17;
+  --text: #241A17;
+  --muted: #6E5C5E;
+  --light-gray: #F9F5F0;
+  --background: #F4E9E2;
+  --dark-bg: #4D0710;
+  --dark-text: #F4E9E2;
+  --grid: #E6D8CC;
+  --border: #DCC4AB;
+  --success: #10B981;
+  --warning: #F59E0B;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', 'DM Serif Display', 'Playfair Display', serif;
+  --font-body: 'DM Sans', 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-caption: 'DM Sans', 'Plus Jakarta Sans', sans-serif;
+  --font-button: 'DM Sans', 'Plus Jakarta Sans', sans-serif;
+
+  /* Style System */
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(36, 26, 23, 0.05);
+  --spacing-1: 8px;
+  --spacing-2: 16px;
+  --spacing-3: 24px;
+  --spacing-4: 32px;
+  --spacing-5: 48px;
+  --spacing-6: 64px;
+}
+
+.theme-laiba {
+  --primary: #FF5FA8;
+  --secondary: #FF87C0;
+  --accent: #FFB8D9;
+  --dark: #252525;
+  --text: #444444;
+  --muted: #777777;
+  --light-gray: #F7F7F7;
+  --background: #FFFFFF;
+  --dark-bg: #252525;
+  --dark-text: #FFFFFF;
+  --grid: #ECECEC;
+  --border: #E6E6E6;
+}
+
+.theme-aina {
+  --primary: #3D1418;
+  --secondary: #58242A;
+  --accent: #E4D5C5;
+  --dark: #2C1819;
+  --text: #362224;
+  --muted: #6E5C5E;
+  --light-gray: #F9F5F0;
+  --background: #F4EEE6;
+  --dark-bg: #3D1418;
+  --dark-text: #FAF6F0;
+  --grid: #EAE0D4;
+  --border: #E2D4C6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--saas-text-primary);
+  background-color: var(--saas-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--saas-text-primary);
+  font-weight: 700;
+}
+
+button {
+  font-family: var(--font-button);
+  cursor: pointer;
+}
+
+.btn-primary {
+  border: 1.5px solid var(--saas-accent);
+  background-color: var(--saas-accent);
+  color: #FFFFFF;
+  border-radius: var(--saas-radius-sm);
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(77, 7, 16, 0.15);
+}
+
+.btn-primary:hover {
+  background-color: var(--saas-accent-hover);
+  border-color: var(--saas-accent-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(77, 7, 16, 0.25);
+}
+
+.bg-grid {
+  background-color: var(--saas-stage-bg);
+  background-image: 
+    linear-gradient(to right, var(--saas-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--saas-grid-line) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--saas-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C9C0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8AAA0;
+  border-radius: 4px;
+}
+
+/* =========================================================
+   Motion & Dynamic Visual System Animations
+   ========================================================= */
+
+@keyframes techNodeFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes techSlideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-28px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes techScaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  70% {
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes techFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes techDrawLine {
+  0% {
+    stroke-dashoffset: 32;
+    opacity: 0.2;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+}
+
+@keyframes techDrawLineHorizontal {
+  0% {
+    stroke-dashoffset: 40;
+    opacity: 0.2;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+}
+
+@keyframes techAuraPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+}
+
+@keyframes motionPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.025);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* --- NEW: Premium Item Stagger Entrance --- */
+@keyframes itemSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+    filter: blur(2px);
+  }
+  60% {
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+/* --- NEW: Left-side slide in for icon/checklist rows --- */
+@keyframes itemSlideLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* --- NEW: Gentle scale-in for tool cards & comparison blocks --- */
+@keyframes cardScaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* --- NEW: Glowing border pulse on AI/highlight nodes --- */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(77, 7, 16, 0.0);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(77, 7, 16, 0.12), 0 0 20px rgba(77, 7, 16, 0.08);
+  }
+}
+
+/* --- NEW: Animated SVG connection line draw-in --- */
+@keyframes drawConnector {
+  0% {
+    stroke-dashoffset: 120;
+    opacity: 0.1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.65;
+  }
+}
+
+/* --- NEW: Shimmer sweep for title text (subtle) --- */
+@keyframes titleShimmer {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- NEW: Floating gentle bob for cover slide visuals --- */
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+/* --- NEW: Pulsing dot for active/live data indicators --- */
+@keyframes liveDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.75); }
+}
+
+/* --- NEW: Rotating ring for connection/processing indicators --- */
+@keyframes spinRing {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* --- Utility Classes (CSS-class based, safe for export) --- */
+
+.motion-fade-in {
+  animation: techNodeFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.motion-slide-in {
+  animation: techNodeFadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.motion-scale-in {
+  animation: techNodeFadeIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.motion-pulse-active {
+  animation: motionPulse 2.5s ease-in-out infinite;
+}
+
+/* Stagger utility for list items */
+.anim-item-up {
+  animation: itemSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-item-left {
+  animation: itemSlideLeft 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-card-in {
+  animation: cardScaleIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-glow-pulse {
+  animation: glowPulse 2.8s ease-in-out infinite;
+}
+
+.anim-title-in {
+  animation: titleShimmer 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.anim-float {
+  animation: gentleFloat 3.5s ease-in-out infinite;
+}
+
+.anim-live-dot {
+  animation: liveDot 1.4s ease-in-out infinite;
+}
+
+.anim-draw-connector {
+  animation: drawConnector 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+

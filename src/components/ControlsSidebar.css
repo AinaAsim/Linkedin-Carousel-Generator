@@ -1,0 +1,109 @@
+.sidebar-container {
+  padding: var(--spacing-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  background-color: var(--saas-surface);
+}
+
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.sidebar-section h4 {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--saas-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.mode-toggle {
+  display: flex;
+  background: var(--saas-surface-subtle);
+  border-radius: var(--saas-radius);
+  padding: 4px;
+  border: 1px solid var(--saas-border);
+}
+
+.mode-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  border-radius: calc(var(--saas-radius) - 4px);
+  color: var(--saas-text-secondary);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mode-btn.active {
+  background: var(--saas-accent);
+  color: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(77, 7, 16, 0.2);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--saas-text-primary);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--saas-border);
+  border-radius: var(--saas-radius-sm);
+  font-family: var(--font-body);
+  outline: none;
+  background-color: var(--saas-surface);
+  color: var(--saas-text-primary);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--saas-accent);
+  box-shadow: 0 0 0 2px rgba(77, 7, 16, 0.1);
+}
+
+.btn-secondary {
+  border: 1px solid var(--saas-border);
+  background: var(--saas-surface);
+  padding: 8px 14px;
+  border-radius: var(--saas-radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--saas-text-primary);
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--saas-surface-hover);
+  border-color: var(--saas-border-strong);
+  color: var(--saas-accent);
+}
+
+.font-scale-control {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
